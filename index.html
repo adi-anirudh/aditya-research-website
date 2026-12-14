@@ -6,7 +6,7 @@
     <title>Aditya Anirudh Jonnalagadda</title>
     <meta
       name="description"
-      content="Aditya Anirudh Jonnalagadda — PhD student in computer architecture at NUS, working on hardware and systems for efficient LLM inference: near-memory processing, dataflow, and emerging memory."
+      content="Aditya Anirudh Jonnalagadda — PhD student in Computer Science at NUS, researching computer architecture, memory systems, and machine learning systems for efficient LLM inference."
     />
     <meta name="author" content="Aditya Anirudh Jonnalagadda" />
     <meta name="theme-color" content="#0b0e14" />
@@ -16,7 +16,7 @@
     <meta property="og:title" content="Aditya Anirudh Jonnalagadda" />
     <meta
       property="og:description"
-      content="PhD student in computer architecture at NUS — hardware and systems for efficient LLM inference."
+      content="PhD student in Computer Science at NUS — computer architecture, memory systems, and machine learning systems for efficient LLM inference."
     />
     <meta name="twitter:card" content="summary" />
 
@@ -45,6 +45,8 @@
               : "dark";
           }
           document.documentElement.setAttribute("data-theme", t);
+          var m = document.querySelector('meta[name="theme-color"]');
+          if (m) m.setAttribute("content", t === "light" ? "#f6f4ee" : "#0b0e14");
         } catch (e) {
           document.documentElement.setAttribute("data-theme", "dark");
         }
